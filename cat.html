@@ -1,0 +1,275 @@
+<html>
+
+<head>
+    <title>Home Page</title>
+    <style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+}
+ 
+        :root {
+            --x: 'Montserrat', sans-serif;
+            --a: #f3c6c9;
+            /* للهيدر */
+            --b: #d99195;
+            /* لكلام الهيدر */
+            --c: Copperplate, Papyrus, fantasy;
+            --d: #fae0e1;
+            /* لاول Div */
+            --e:#e58a8f;
+            /* لتانى div */
+        }
+       .header {
+            width: 100%;
+            height: 100px;
+            background-color: var(--a);
+            color: var(--b);
+            font-family: var(--c);
+            display: flex;
+            gap: 10px;
+            border: var(--b) 1px solid;
+        }
+
+        .header-item {
+            margin: 30px 20px;
+            /* قللي المارجن شوية عشان السهم ميرجعش */
+            display: inline-block;
+            cursor: pointer;
+            transition: transform 0.2s;
+            text-decoration: none;
+            color: var(--b);
+        }
+
+        .header-item:hover {
+            transform: translateY(-3px);
+
+        }
+
+        .websitename {
+            width: 10%;
+            height: 50px;
+            margin-left: 780px;
+            color: var(--b);
+            font-family: var(--c);
+            text-shadow: 0 4px 10px white;
+        }
+
+        .div1 {
+            width: 100%;
+            height: 400px;
+            background-color: var(--d);
+            border: var(--b) 1px solid;
+        }
+        .welcome{
+            width: 50%;
+            height: 100%;
+            float: right;
+            margin-right: 80px;
+        }
+        .div2{
+            width: 100%;
+            height: 400px;
+            background-color: var(--e);
+            border: var(--b) 1px solid;
+            overflow: hidden;
+        }
+        .container-blob {
+    position: relative; /* لجعل الصور تتحرك بداخلها فقط */
+    float: right;
+    width: 300px; /* عرض تقريبي يناسب الدايرة */
+    height: 300px;
+     filter: drop-shadow(0 0 5px #ffceca) drop-shadow(0 0 5px #ffceca);
+    margin-right: 50px;
+}
+
+.blob-bg {
+    width: 100%;
+    height: auto;
+    /* مكان الدايرة الأساسي */
+}
+
+.cat-overlay {
+    position: absolute;
+    top: 50%; /* لتحريك القطة للمنتصف */
+    left: 50%;
+    transform: translate(-50%, -50%); /* لضبط القطة في المركز تماماً */
+    width: 180px; /* صغري حجم القطة ليكون أصغر من الدايرة */
+    height: auto;
+    z-index: 2; /* للتأكد أنها فوق الدايرة */
+}
+.left1{
+    
+            width: 30%;
+            height: 55%;
+            float: left;
+            margin: 20px 20px ;
+            color: var(--d);
+            font-family: var(--c);
+        
+}
+.left2{
+    
+            width: 20%;
+            height: 20%;
+            float: left;
+            margin: 280px 50px ;
+            border-radius: 30px 50px ;
+            box-shadow: 0 0 30px var(--a);
+            background-color: var(--a);
+            color: var(--b);
+            font-family: var(--c);
+        
+} 
+.footer{
+width: 100%;
+height: 350px;
+background-color: var(--a);
+font-family: var(--c);
+color: var(--b);
+ border: var(--b) 1px solid;  
+clear: both;
+
+}
+.part{
+width: 50%;
+height: 100%;
+font-family: var(--c);
+ float: left;
+
+
+}
+.left3{
+    
+            width: 20%;
+            height: 20%;
+            float: right;
+            border-radius: 50px 50px ;
+            box-shadow: 0 0 30px var(--a);
+            background-color: #d31d291c;
+            color: var(--b);
+            font-family: var(--c);
+        margin-right: 150px;
+}  
+.contactus{
+    width: 40%; 
+    height: 300px;
+    background-color: #e58a8f1e;
+    border: var(--e) 2px solid;
+    font-family: var(--c);
+    color: var(--e); 
+    margin: 25px 150px ;
+border-radius: 30px 0;
+box-shadow: 0 0 20px var(--e);
+}
+    </style>
+</head>
+
+<body>
+
+    <div class="header">
+        <a href="cat.html" class="header-item"><strong><u>Home</u></strong></a>
+        <a href="Catlog.html" class="header-item"><strong><u>Catlog</u></strong></a>
+        <a href="Care&Contact.html" class="header-item"><strong><u>Care&Contact</u></strong></a>
+        <div class="websitename">
+            <h1>Pawfect
+                <img src="catiqon.png" alt="" width="20px" height="20px" style="margin-left: 110px; ">
+            </h1>
+        </div>
+    </div>
+
+    <div class="div1">
+        <img src="cat5.png" alt="" width="300px" height="300px"
+            style="float: left; margin-top: 100px;
+            filter: drop-shadow(0 0 5px #c6c3be) drop-shadow(0 0 5px #c6c3be);">
+    <div class="welcome">
+<h1 style="color: var(--b); margin-top: 10px;"><center>Welcome to Pawfect!</center></h1>
+<h2 style="color: var(--b); font-family: var(--c);
+            text-shadow: 0 0 2px var(--b); margin-top: 20px;">
+   <center>
+    "Cats are more than just pets; they are the quiet heartbeat of 
+    our homes and the furry friends who know us best. Understanding their world and learning how 
+    to care for them is the greatest gift we can give back.
+At Pawfect, we provide you with expert tips, behavioral guides, 
+and all the love-driven advice you need to ensure your cat lives their most comfortable and joyful life. 
+Because every purr tells a story, and we're here to help you understand it."
+   </center> 
+</h2>
+    </div>
+        </div>
+
+<div class="div2">
+    <div class="container-blob">
+        <img src="blob pink.png" class="blob-bg" alt="blob">
+        <img src="catblob.png" class="cat-overlay" alt="cat">
+    </div>
+    <div class="left1">
+<ul style="margin-left: 50px; margin-top: 50px;">
+<li>          <h1 >Essential Tips</h1>    </li>
+<br>
+<li>          <h1 > Cat Care 101 </h1>    </li>
+<br>    
+<li>      <h1 >  Purrfect Advice</h1>        </li>
+</ul>
+    </div>
+    <div class="left2">
+<h2 style="margin-top: 20px;"><center>Explore Tips</center></h2> 
+    </div>
+</div>
+
+<div class="footer">
+<div class="part" >
+    <div class="contactus">
+        <h1 style="margin-top: 30px; "><center><u>Contact Us</u></center></h1>
+        <h1 style="margin-top: 40px; ">
+   <ul style="margin-left: 50px;">
+    <li>  Facebook  </li>
+<li> Instgram   </li>
+<li>   Threads </li>
+</ul> 
+</h1>
+    </div>
+ 
+</div>
+
+<div class="part"  >
+<img src="arrowpink.png" alt="" width="150px" height="116px" style=" float: left; margin-left: 20px;  
+            filter: drop-shadow(0 0 2px var(--e)) drop-shadow(0 0 2px var(--e));">
+
+<img src="shorat.png" alt="" width="150px" height="116px" style=" float: right; margin-right: 150px; margin-top: 60px; 
+            filter: drop-shadow(0 0 3px var(--e)) drop-shadow(0 0 3px var(--e));">
+<h1 style="margin-top: 120px;  width: 60%; height: 40%;  margin-left: 30px;"><center>If you would like to take advice for your pet!</center></h1>
+
+<div class="left3" style="width: 30%;">
+
+    <h2><center style="margin-top: 10px;">Send Now!</center></h2> 
+</div>
+</div>
+
+</div>
+</body>
+
+</html>
+
+
+
+
+
+<!-- 
+
+
+<div class="contactus">
+ <ul>
+<li>    </li>
+<li>    </li>
+    <li>    </li>
+</ul> 
+</div>  -->
+
+
+   <!-- <div class="part" style="background-color: black;"> </div> -->
